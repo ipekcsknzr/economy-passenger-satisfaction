@@ -79,12 +79,15 @@ The CSV files may need to be uploaded again when starting a new Colab session.
 1. Download or clone this repository.
 2. Install the analysis libraries and JupyterLab:
 
-   pip install -r requirements.txt
-   pip install jupyterlab
+   ```bash
+   pip install -r requirements.txt jupyterlab
+   ```
 
 3. Start JupyterLab from the repository folder:
 
+   ```bash
    jupyter lab
+   ```
 
 4. Open the notebook and run all cells from top to bottom.
 
